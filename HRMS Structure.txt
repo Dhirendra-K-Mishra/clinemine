@@ -1,0 +1,52 @@
+clinemine/
+├── README.md
+├── cline.md
+├── HRMS Structure.txt
+├── package.json
+├── backend/
+│   ├── package.json
+│   └── src/
+│       ├── server.js
+│       ├── config/
+│       │   └── db.js
+│       ├── db/
+│       │   └── schema.sql
+│       ├── middlewares/
+│       │   └── auth.js
+│       ├── routes/
+│       │   ├── assignments.js
+│       │   ├── auth.js
+│       │   ├── guards.js
+│       │   └── sites.js
+│       └── services/
+│           └── recommendationEngine.js
+└── frontend/
+    ├── index.html
+    ├── package.json
+    ├── stylelint.config.js
+    ├── tailwind.config.js
+    ├── vite.config.js
+    └── src/
+        ├── App.jsx
+        ├── index.css
+        ├── main.jsx
+        ├── components/
+        │   ├── Footer.jsx
+        │   ├── Navbar.jsx
+        │   └── PrivateRoute.jsx
+        ├── context/
+        │   └── AuthContext.jsx
+        └── pages/
+            ├── EmployeeDashboard.jsx
+            ├── LoginPage.jsx
+            ├── NotFoundPage.jsx
+            ├── OwnerDashboard.jsx
+            ├── employee/
+            │   ├── MyAssignments.jsx
+            │   └── Profile.jsx
+            └── owner/
+                ├── Assignments.jsx
+                ├── DashboardHome.jsx
+                ├── Guards.jsx
+                ├── ReplacementSuggestions.jsx
+                └── Sites.jsx
